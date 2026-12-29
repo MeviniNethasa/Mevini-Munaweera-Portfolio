@@ -35,12 +35,14 @@ export const skillGroups = [
 ];
 
 export const experience = [
-  { date: 'Jul 2026 — Present', title: 'AI Launch Pad Participant', company: 'Ascentic Sri Lanka', text: 'Designing AI-driven solutions in a startup incubation program with industry mentors.' },
+  { date: 'Nov 2026 — Present', title: 'AI System Engineer', company: 'TaskForce AI', text: 'Designing and building intelligent voice agents for real-world conversational workflows.' },
+  { date: 'Jul 2026 — Sep 2026', title: 'AI Launch Pad Participant', company: 'Ascentic Sri Lanka', text: 'Designing AI-driven solutions in a startup incubation program with industry mentors.' },
   { date: 'Feb — May 2026', title: 'Sales Executive', company: 'Softlogic Life Insurance PLC', text: 'Provided client consultation, maintained customer relationships, and supported accurate policy processes.' },
   { date: '2025', title: 'Banking Operations Intern', company: 'Seylan Bank PLC', text: 'Supported daily banking operations, customer documentation, and branch administration.' },
 ];
 
 export const volunteering = [
+  { name: 'SLIIT Women in FOSS', role: 'Subcommittee · Web Development Lead', year: '2026', image: '/assets/wif.jpg', text: 'Leading web development initiatives and building digital platforms for the SLIIT Women in FOSS community.' },
   { name: 'Mozilla Campus Club', role: 'Data Science Subcommittee Member', year: '2026', logo: '/assets/mozilla-logo.png', image: '/assets/mozilla.png', text: 'Contributing to data science initiatives, workshops, and collaborative learning activities for the campus community.' },
   { name: 'Odyssey · IEEE IAS', role: 'Web Development Team Member', year: '2026', logo: '/assets/ieee-ias-logo.png', image: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80', text: 'Building and maintaining web-based components that support the Odyssey event experience and its technical team.' },
   { name: 'AIESEC in SLIIT', role: 'Team Leader, Customer Experience', year: '2026', logo: '/assets/aiesec-logo.png', image: '/assets/aiesec-member.jpeg', text: 'Leading customer-experience activities, coordinating the team, and helping participants feel supported throughout OGTa.' },
